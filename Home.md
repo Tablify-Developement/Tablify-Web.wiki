@@ -16,8 +16,8 @@ Rogier Noah | [pseudo] | [Lien US] | [Lien US]
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : ExpressJS + NodeJS + PostgreSQL
+* Frontend : NextJS + TailwindCSS
 * ... 
 
 ## Site du projet
