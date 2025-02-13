@@ -1,13 +1,13 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe [G18] - Projet Tablify
 
 ## Membres du groupe
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+Defleriere Guillaume | GuillaumeDelferiere | [Lien US] | [Lien US] 
+Jones Cian | CianCode | [Lien US] | [Lien US] 
+Narcisi Emmanuel | manunar | [Lien US] | [Lien US] 
+Rogier Noah | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
