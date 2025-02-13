@@ -16,8 +16,8 @@ Plateforme de réservation de table en ligne répondant au besoin de simplifier 
 
 ## Technologies choisies
 
-* Backend : ExpressJS + NodeJS + PostgreSQL
-* Frontend : NextJS + TailwindCSS
+* Backend : **ExpressJS + NodeJS + PostgreSQL**
+* Frontend : **NextJS + TailwindCSS**
 * ... 
 
 ## Site du projet
