@@ -12,7 +12,7 @@ Rogier Noah | [pseudo] | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+Plateforme de réservation de table en ligne répondant au besoin de simplifier l’accès aux restaurants et de favoriser les rencontres sociales en permettant aux clients de partager leur table avec des inconnus. La cible inclut les restaurants souhaitant optimiser leur gestion des places et attirer plus de clients, ainsi que les particuliers cherchant des expériences conviviales. L’intégration de capteurs sur les chaises permet un suivi en temps réel des places et tables occupées, offrant une gestion efficace et une meilleure expérience utilisateur.
 
 ## Technologies choisies
 
