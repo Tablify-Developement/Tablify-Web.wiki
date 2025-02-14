@@ -7,7 +7,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 Defleriere Guillaume | GuillaumeDelferiere | [Lien US] | [Lien US] 
 Jones Cian | CianCode | [Lien US] | [Lien US] 
 Narcisi Emmanuel | manunar | [Lien US] | [Lien US] 
-Rogier Noah | [pseudo] | [Lien US] | [Lien US] 
+Rogier Noah | Seignif | [Lien US] | [Lien US] 
 
 
 ## Description du projet
