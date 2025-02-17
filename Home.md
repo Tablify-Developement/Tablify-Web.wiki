@@ -27,7 +27,7 @@ Plateforme de réservation de table en ligne répondant au besoin de simplifier 
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
+* [Gestionnaire de tâches](https://github.com/orgs/Tablify-Developement/projects/2)
 * [Gestionnaire de temps](https://url_to_fill)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
