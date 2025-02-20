@@ -292,9 +292,9 @@ Le restaurant peut gérer en temps réel toutes les informations essentielles po
 ---
 
 
-## **US006 - Annulation d'une Réservation**
+## **US005 - Annulation d'une Réservation**
 
-**Code**: US006  
+**Code**: US005
 **Auteur**: Jones Cian  
 **Priorité**: Haute  
 **Date de création**: 2025-02-11
@@ -362,9 +362,9 @@ Permet aux clients de modifier leurs plans sans pénaliser la plateforme et lib�
 
 ---
 
-## **US007 - Modification d'une Réservation**
+## **US006 - Modification d'une Réservation**
 
-**Code**: US007  
+**Code**: US006
 **Auteur**: Jones Cian  
 **Priorité**: Moyenne  
 **Date de création**: 2025-02-11
@@ -431,9 +431,9 @@ Permet une flexibilité dans les réservations, offrant une meilleure expérienc
 
 ---
 
-## **US008 - Gestion des Avis Clients**
+## **US007 - Gestion des Avis Clients**
 
-**Code**: US008  
+**Code**: US007 
 **Auteur**: Jones Cian  
 **Priorité**: Moyenne  
 **Date de création**: 2025-02-11
