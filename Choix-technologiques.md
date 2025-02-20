@@ -4,32 +4,62 @@
 + Les spécificités de la technologie choisie sont mises en avant : avantages / inconvénients et comparaison avec minimum deux technologies concurrentes.  
 ```
 
-# 1. Backend
+# Choix des technologies
 
-**[Technologies choisies avec justification]**
+## 1. Backend
 
-## 1.1 Justification du choix 
+### Technologies choisies avec justification
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+Nous avons choisi **Node.js** avec **Express.js** pour le backend.
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+#### 1.1 Justification du choix
 
-# 2. Backend : base de données
+- **Performance et scalabilité** : Modèle asynchrone et non-bloquant, idéal pour les applications en temps réel.
+- **Écosystème riche** : Large variété de modules disponibles via NPM.
+- **Uniformité du langage** : Utilisation de JavaScript sur toute la stack.
 
-**[Technologies choisies avec justification]**
+#### Comparaison
 
-## 2.1 Justification du choix 
+- **Django (Python)** : Moins adapté aux systèmes asynchrones.
+- **Spring Boot (Java)** : Plus complexe et lourd.
 
-# 3. Frontend
+---
 
-**[Technologies choisies avec justification]**
+## 2. Backend : base de données
 
-## 3.1 Justification du choix 
+### Technologies choisies avec justification
 
+Nous avons choisi **PostgreSQL** comme base de données.
 
-# 4. Autres choix
+#### 2.1 Justification du choix
 
+- **Fiabilité et intégrité** : Support ACID complet.
+- **Performance** : Meilleure gestion des transactions complexes.
+- **Extensibilité** : Support natif du JSON tout en restant SQL.
+
+#### Comparaison
+
+- **MongoDB** : Moins efficace pour les relations complexes.
+- **MySQL** : Moins performant sur des requêtes analytiques.
+
+---
+
+## 3. Frontend
+
+### Technologies choisies avec justification
+
+Nous avons choisi **Next.js** avec **TailwindCSS**.
+
+#### 3.1 Justification du choix
+
+**Next.js** :
+- Rendu côté serveur (SSR) et statique (SSG) pour de meilleures performances.
+- Gestion du routage et des API routes intégrée.
+
+**Comparaison** :
+- **Vue.js** : Moins flexible en SSR.
+- **Angular** : Plus complexe.
+
+**TailwindCSS** :
+- Utility-first pour un style rapide et efficace.
+- CSS optimisé, contrairement à Bootstrap.
