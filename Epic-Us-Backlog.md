@@ -35,3 +35,5 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 # 3. User Stories
 
 [User Stories - Gestion des Restaurants - Jones Cian](https://github.com/Tablify-Developement/Tablify-Web/wiki/User-Stories-%E2%80%90-Gestion-des-Restaurants-%E2%80%90-Jones-Cian)
+
+[User Stories - Gestion utilisateur - Delferiere Guillaume](https://github.com/Tablify-Developement/Tablify-Web/wiki/User-Stories-%E2%80%90-Gestion-utilisateur-%E2%80%90-Guillaume-Delferiere)
