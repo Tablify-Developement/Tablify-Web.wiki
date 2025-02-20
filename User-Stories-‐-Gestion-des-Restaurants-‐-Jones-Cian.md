@@ -161,7 +161,7 @@ Permet au restaurant de gérer ses ressources (tables), d'adapter ses réservati
 ---
 
 ### **Description**:
-**En tant que** Administrateur,  
+**En tant que** Utilisateur,  
 **Je souhaite** pouvoir créer un nouveau restaurant et le lier à des informations de gestion (nom, adresse, contact, etc.),  
 **Afin de** permettre au restaurant de commencer à utiliser la plateforme pour gérer ses réservations et ses horaires.
 
@@ -174,20 +174,21 @@ Permet à un restaurant de s'inscrire sur la plateforme, d'être visible pour le
 
 ### **Critères d'acceptation** :
 - Le processus de création du restaurant inclut la saisie du nom, de l'adresse, du contact et de la description.
-- Le restaurant peut être validé et activé après la création.
-- Une fois le restaurant créé, l'administrateur peut voir et gérer ses informations depuis le backend.
+- Le restaurant doit être validé par un administrateur et activé après la confirmation.
+- Une fois le restaurant créé, l'utilisateur peut voir et gérer ses informations depuis le backend.
 - Un email de confirmation est envoyé à l'email associé au restaurant.
 
 ---
 
 ### **Scénario de test** :
 1. **Scénario 1 : Création d'un restaurant**  
-   - L'administrateur saisit les informations nécessaires pour créer un restaurant.
+   - L'utilisateur saisit les informations nécessaires pour créer un restaurant.
    - Le restaurant est ajouté à la base de données et visible dans le dashboard de l'administrateur.
+   - L'administrateur valide le restaurant.
    - Un email de confirmation est envoyé.
 
 2. **Scénario 2 : Échec de la création (champ manquant)**  
-   - L'administrateur soumet un formulaire incomplet.
+   - L'utilisateur soumet un formulaire incomplet.
    - Le système affiche un message d'erreur et empêche la création du restaurant.
 
 ---
