@@ -15,7 +15,9 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 * Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Restaurateur : 
+
+* Guest (à voir si le temps) : 
 
 # 2. EPICs
 
