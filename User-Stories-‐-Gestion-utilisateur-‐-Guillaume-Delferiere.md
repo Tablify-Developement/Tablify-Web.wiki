@@ -113,8 +113,76 @@ Dépend du système de gestion des sessions utilisateur et de la base de donnée
 **Ressources** : Frontend(React, ShadCN), Backend(Node.js, PostgreSQL)
 ***
 
-## 🚀 US015 - Mise à jour des préférences utilisateur
-**Code** : US015
+## 🚀 US015 - Interface utilisateur
+
+**Code**: US015  
+**Auteur**: Guillaume DELFERIERE  
+**Priorité**: Haute  
+**Date de création**: 18-02-2025
+
+### 🔷 **Description**
+**En tant qu'** utilisateur connecté,  
+**Je souhaite** avoir une interface utilisateur **Settings** avec des rubriques regroupant les informations personnelles, les préférences, les centres d'intérêt,  
+**Afin d'** avoir une centralisation de mes informations.
+
+
+### 🔷 **Valeur pour le client**
+Permet à l'utilisateur d'avoir toutes ses informations regroupées sur une seule page pour améliorer son expérience d'utilisation.
+
+
+### 🔷 **Critères d'acceptation**
+- Une page **Settings** regroupant des rubriques sur les informations personnelles, les préférences et les centres d'intérêt.
+- Les modifications sont enregistrées et appliquées immédiatement.
+- L'interface est intuitive et facile à naviguer.
+
+
+### 🔷 **Scénario de test**
+1. **Scénario 1 : Accès à la page Settings**
+   - L'utilisateur se connecte à son compte.
+   - L'utilisateur accède à la page **Settings**.
+   - La page affiche les rubriques : Informations personnelles, Préférences, Centres d'intérêt.
+
+2. 🔷 **Scénario 2 : Modification des informations personnelles**
+   - L'utilisateur accède à la rubrique "Informations personnelles".
+   - L'utilisateur modifie son nom et enregistre les changements.
+   - Les modifications sont enregistrées et affichées immédiatement.
+
+3. 🔷 **Scénario 3 : Modification des préférences**
+   - L'utilisateur accède à la rubrique "Préférences".
+   - L'utilisateur modifie ses préférences de langue et enregistre les changements.
+   - Les modifications sont appliquées immédiatement à l'interface.
+
+4. 🔷 **Scénario 4 : Modification des centres d'intérêt**
+   - L'utilisateur accède à la rubrique "Centres d'intérêt".
+   - L'utilisateur ajoute un nouveau centre d'intérêt et enregistre les changements.
+   - Les modifications sont enregistrées et utilisées pour les recommandations.
+
+
+### 🔷 **Dépendances**
+- Dépend de la **gestion des utilisateurs** pour l'authentification et la récupération des informations.
+- Dépend de la **gestion des préférences** et des **centres d'intérêt** pour l'affichage et la mise à jour des données.
+ 
+
+### 🔷 **Tâches techniques**
+1. Implémenter une page **Settings** avec différentes rubriques (Informations personnelles, Préférences, Centres d'intérêt).
+2. Créer des formulaires pour chaque rubrique permettant la modification des données.
+3. Mettre en place la sauvegarde immédiate des modifications dans la base de données.
+4. Assurer la synchronisation des modifications avec l'interface utilisateur.
+ 
+
+### 🔷 **Prérequis techniques**
+- Base de données (PostgreSQL) : Tables `users`, `preferences`, `interests` pour stocker les informations.
+- API : Endpoints pour la récupération et la mise à jour des informations (`GET /users/settings`, `PUT /users/settings`).
+- Framework Frontend : ShadCN pour les interfaces utilisateur et les formulaires.
+
+
+### 🔷 **Complexité estimée**
+**Durée estimée** : 1 jour  
+**Ressources** : Frontend (React, ShadCN), Backend (Node.js, PostgreSQL).
+ 
+*** 
+## 🚀 US016 - Mise à jour des préférences utilisateur
+**Code** : US016
 
 **Auteur** : Guillaume DELFERIERE
 
@@ -125,17 +193,17 @@ Dépend du système de gestion des sessions utilisateur et de la base de donnée
 ### 🔷 Description
 **En tant qu'** utilisateur connecté,
 
-**Je souhaite** pouvoir mettre à jour mes préférences (langue, notifications, rôles, etc.)
+**Je souhaite** pouvoir mettre à jour mes préférences (langue, notifications, etc.)
 
 **Afin de** personnaliser mon expérience sur la plateforme
 
 ### 🔷 Valeur pour le client
-Permet à l'utilisateur de personnaliser son expérience en fonction des ses préférences, 
+Permet à l'utilisateur de personnaliser son expérience en fonction de ses préférences, 
 améliorant ainsi son confort d'utilisation
 
 ### 🔷 Critères d'acceptation :
 
-- Une page **Préférences** permet l'édition des préférences
+- Une rubrique **Préférences** dans la page **Settings** permet l'édition des préférences
 - Les modifications sont enregistrées et appliquées immédiatement
 - Les préférences sont utilisées pour personnaliser l'interface et les notifications
 
@@ -153,7 +221,7 @@ améliorant ainsi son confort d'utilisation
 Dépend du système de gestion des utilisateurs pour l'authentification et la récupération des préférences
 
 ### 🔷 Tâches Techniques
-1. Implémenter une page **Préférences** avec un formulaire d'édition
+1. Implémenter une rubrique **Préférences** dans la page settings avec un formulaire d'édition
 2. Enregistrer les préférences dans la base de données
 3. Appliquer les préférences à l'interface et aux notifications
 
@@ -169,8 +237,8 @@ Dépend du système de gestion des utilisateurs pour l'authentification et la r�
 **Ressources** : Frontend(React, ShadCN), Backend(Node.js, PostgreSQL)
 ***
 
-## 🚀 US016 - Mise à jour des centres d'intérêts
-**Code** : US016 
+## 🚀 US017 - Mise à jour des centres d'intérêts
+**Code** : US017
 
 **Auteur** : Guillaume DELFERIERE
 
@@ -188,7 +256,7 @@ Permet à l'utilisateur de recevoir des recommandations
 et des contenus personnalisés en fonction de ses centres d'intérêt.  
 
 ### 🔷 Critères d'acceptation
-- Une page "Centres d'intérêt" permet l’édition des centres d'intérêt.
+- Une rubrique **Centres d'intérêt** dans la page **Settings** permet l’édition des centres d'intérêt.
 - Les modifications sont enregistrées et utilisées pour les recommandations.
 - Les recommandations sont mises à jour en fonction des nouveaux centres d'intérêt.  
 
@@ -206,7 +274,7 @@ et des contenus personnalisés en fonction de ses centres d'intérêt.
 - Dépend de la **gestion des utilisateurs** pour l'authentification et la récupération des centres d'intérêt.  
 
 ### 🔷 Tâches techniques :
-1. Implémenter une page "Centres d'intérêt" avec un formulaire d'édition.
+1. Implémenter une rubrique **Centres d'intérêt** dans la page **Settings** avec un formulaire d'édition.
 2. Enregistrer les centres d'intérêt dans la base de données.
 3. Utiliser les centres d'intérêt pour les recommandations.  
 
@@ -219,8 +287,8 @@ et des contenus personnalisés en fonction de ses centres d'intérêt.
 **Durée estimée** : 1 jour  
 **Ressources** : Frontend (React, ShadCN), Backend (Node.js, PostgreSQL).
 
-## 🚀 US017 - Suppression du compte utilisateur
-**Code** : US017
+## 🚀 US018 - Suppression du compte utilisateur
+**Code** : US018
 
 **Auteur** : Guillaume DELFERIERE
 
@@ -251,7 +319,7 @@ assurant ainsi le respect de sa vie privée
    3. Le système demande une confirmation
    4. L'utilisateur confirme la suppression
    5. Le compte et les données associées sont supprimés de la base de données
-2. **Scénario 2 : Annulation de la suppression**
+2. Scénario 2 : Annulation de la suppression**
    1. L'utilisateur accède aux paramètres du compte
    2. L'utilisateur clique sur l'option de suppression du compte
    3. Le système demande une confirmation
@@ -277,8 +345,8 @@ Dépend de la gestion des utilisateurs pour l'authentification et la suppression
 **Ressources** : Frontend(React, ShadCN), Backend(Node.js, PostgreSQL)
 ***
 
-## 🚀 US018 - Déconnexion d'un utilisateur
-**Code** : US018
+## 🚀 US019 - Déconnexion d'un utilisateur
+**Code** : US019
 
 **Auteur** : Guillaume DELFERIERE
 
@@ -307,7 +375,7 @@ Assure la sécurité du compte utilisateur et évite les accés non autorisés
    1. L'utilisateur clique sur **Déconnexion**
    2. La session est supprimée
    3. L'utilisateur est redirigé vers la page d'accueil
-4. **Scénario 2 : Tentative d'accès après déconnexion**
+2. **Scénario 2 : Tentative d'accès après déconnexion**
    1. L'utilisateur se déconnecte
    2. L'utilisateur tente d'accéder à une page protégée
    3. Le système redirige l'utilisateur vers une page de connexion
@@ -330,3 +398,5 @@ Dépend du système des gestions des utilisateurs pour l'authentification et la 
 
 - **Durée estimée** : 1 jour
 - **Ressources** : Frontend (React, ShadCN), Backend(Node.js, PostgreSQL)
+***
+
