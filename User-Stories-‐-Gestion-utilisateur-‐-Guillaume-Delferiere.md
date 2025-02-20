@@ -125,7 +125,7 @@ Dépend du système de gestion des sessions utilisateur et de la base de donnée
 ### 🔷 Description
 **En tant qu'** utilisateur connecté,
 
-**Je souhaite** pouvoir mettre à jour mes préférences (langue, notifications, etc.)
+**Je souhaite** pouvoir mettre à jour mes préférences (langue, notifications, rôles, etc.)
 
 **Afin de** personnaliser mon expérience sur la plateforme
 
