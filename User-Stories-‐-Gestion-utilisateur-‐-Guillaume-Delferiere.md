@@ -251,7 +251,7 @@ assurant ainsi le respect de sa vie privée
    3. Le système demande une confirmation
    4. L'utilisateur confirme la suppression
    5. Le compte et les données associées sont supprimés de la base de données
-2. Scénario 2 : Annulation de la suppression**
+2. **Scénario 2 : Annulation de la suppression**
    1. L'utilisateur accède aux paramètres du compte
    2. L'utilisateur clique sur l'option de suppression du compte
    3. Le système demande une confirmation
