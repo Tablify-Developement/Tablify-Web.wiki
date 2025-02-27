@@ -40,4 +40,4 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 [User Stories - Gestion utilisateur - Delferiere Guillaume](https://github.com/Tablify-Developement/Tablify-Web/wiki/User-Stories-%E2%80%90-Gestion-utilisateur-%E2%80%90-Guillaume-Delferiere)
 
-[User Stories - Gestion Réservations - Noah Rogier](https://github.com/Tablify-Developement/Tablify-Web/wiki/User-Story-%E2%80%90-Gestion-des-réservations-%E2%80%90-Rogier-Noah)
+[User Stories - Gestion Réservation - Noah Rogier](https://github.com/Tablify-Developement/Tablify-Web/wiki/User-Story-%E2%80%90-Gestion-des-réservations-%E2%80%90-Rogier-Noah)
