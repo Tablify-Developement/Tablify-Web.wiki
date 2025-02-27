@@ -1,4 +1,4 @@
-[User Stories - Gestion des réservations - Noah Rogier](https://github.com/Tablify-Developement/Tablify-Web/wiki/User-Story-%E2%80%90-Gestion-des-réservations-%E2%80%90-Rogier-Noah)# Résumé coaching 2b 
+# Résumé coaching 2b 
 ```diff
 + Les utilisateurs de l'application sont identifiés et présentés dans le Wiki dans le backlog, éventuellement en utilisant des personas. 
 + Les EPIC(regroupement logique de fonctionnalités) sont définies et décrites pour le projet, un EPIC par étudiant. 
