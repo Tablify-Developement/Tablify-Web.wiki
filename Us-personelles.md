@@ -29,13 +29,42 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
 
+[US Personelles Cian Jones](https://github.com/Tablify-Developement/Tablify-Web/wiki/User-Stories-‐-Gestion-des-Restaurants-‐-Jones-Cian)
 
+Voici la liste des US de Cian Jones
+- Configuration des horaires d'ouverture
+- Gestion des tables disponibles
+- Création et gestion des restaurants
+- Dashboard restaurant
+- Annulation d'une réservation
+- Modification d'une réservation
+- Gestion des avis clients
 
+[US Personelles Guillaume Delferiere](https://github.com/Tablify-Developement/Tablify-Web/wiki/User-Stories-‐-Gestion-utilisateur-‐-Guillaume-Delferiere)
 
+Voici la liste des US de Guillaume Delferiere : 
+- Inscription Utilisateur
+- Connexion utilisateur
+- Interface utilisateur
+- Mise à jour des préférences utilisateur
+- Mise à jour des centres d'intérêts
+- Suppression du compte utilisateur
+- Déconnexion utilisateur
 
+[US Personnelles Emmanuel Narcisi](https://github.com/Tablify-Developement/Tablify-Web/wiki/User-Stories-‐-Rejoindre-une-Réservation-‐-Emmanuel-Narcisi)
 
+Voici la liste des US d'Emmanuel Narcisi : 
+- Affichage des réservations ouvertes
+- Système de Matching par centre d'intérêt
+- Système de notation des centres d'intérêt
 
+[US Personnelles Noah Rogier](https://github.com/Tablify-Developement/Tablify-Web/wiki/User-Story-‐-Gestion-des-réservations-‐-Rogier-Noah)
 
+Voici la liste des US de Noah Rogier : 
+- Recherche de restaurant 
+- Réservation d'une table
+- Confirmation de réservation par e-mail/sms
+- Annulation de réservation
 
 
 
