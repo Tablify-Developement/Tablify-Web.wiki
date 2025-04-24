@@ -19,7 +19,7 @@ Branche `develop`
 - Branche d'intégration où sont fusionnées les nouvelles fonctionnalités avant leur passage en production 
 - Représente la version en cours de développement
 
-_**Branches feature/***_
+Branches `feature/*`
 - Chaque nouvelle fonctionnalité est developpée dans une branche dédiée 
 - Isolation du code, évitant les conflits avec le travail des autres développeurs
 
