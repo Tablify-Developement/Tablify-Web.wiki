@@ -52,6 +52,8 @@
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
+=> mettre le schéma entité association
+
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
 Un utilisateur peut effectuer une réservation dans un restaurant de son choix.  
