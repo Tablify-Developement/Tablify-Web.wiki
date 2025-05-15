@@ -45,6 +45,7 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 # 1. Organisation du groupe
 
 _[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+
 Nous avons utilisé comme outil de communication Discord. Nous avons créé un serveur sur lequel nous communiquions et faisions des réunions quand le besoin s'en faisait ressentir.  
 Nous faisions une réunion par semaine avant le cours pratique de Développement web afin de voir nos avancements et ce qui avait posé problème.  
 Nous faisons aussi une petite réunion après le cours afin de déterminer ce que chacun allait faire durant la semaine de travail. 
