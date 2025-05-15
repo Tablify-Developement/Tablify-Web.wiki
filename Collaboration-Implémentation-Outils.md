@@ -45,10 +45,16 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 # 1. Organisation du groupe
 
 _[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+Nous avons utilisé comme outil de communication Discord. Nous avons créé un serveur sur lequel nous communiquions et faisions des réunions quand le besoin s'en faisait ressentir.  
+Nous faisions une réunion par semaine avant le cours pratique de Développement web afin de voir nos avancements et ce qui avait posé problème.  
+Nous faisons aussi une petite réunion après le cours afin de déterminer ce que chacun allait faire durant la semaine de travail. 
 
 # 2. Ambiance dans le groupe
 
 _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
+
+L'ambiance dans le groupe est assez bonne. Nous avons cependant rencontré des difficultés de communications avec tous les membres du groupes ce qui a résulté en un manque de transparence dans le travail de certains membres du groupe.  
+Je pense personnellement (Guillaume) que le groupe a manqué d'organisation, il nous a manqué un réel leader de l'organisation afin de faire respecter les deadlines et d'assurer le bon fonctionnement du groupe
 
 # 3. Outils utilisés
 
@@ -57,13 +63,26 @@ _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comme
 
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
 
+Nous avons utilisé Github Projects qui nous a permis d'avoir des tâches bien définies ainsi qu'une clareté suffisante sur les tâches que chacun doit effectuer.  
+Notre workflow est composé de 5 colonnes : 
+- Backlog : colonne comprenant les tâches brutes
+- Ready : colonne comprenant les tâches définies et prêtes à être prise en charge
+- In progress : colonne comprenant les tâches prises en charge par un collaborateur
+- In review : colonne comprenant les tâches finies qui doivent être revues par un autre collaborateur
+- Done : colonne comprenant les tâches finies qui ont été revues par un autre collaborateur
+
 ## 3.2 Gestionnaire de temps
+Nous avions prévu d'utiliser clockify.
 
 ## 3.3 Outils de communication et de partage
+Nous avons créé un serveur discord avec différents salons pour que chaque sujet soit séparé pour éviter toutes confusions.  
+Nous partageons aussi les documents ou liens importants dans ce serveur discord. 
 
 ## 3.4 Outils de développement
 
 _[IDE, extensions, test, etc...]_
+
+Nous avons décidé d'utiliser Webstorm comme IDE.  
 
 ## 3.5 Autres outils
 
@@ -73,3 +92,5 @@ _[Quels autres outils ont été utilisés?  Pourquoi?]_
 # 4. Qualité du code
 
 _[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+
+Nous avons utilisé L'IA générative pour nous assurer que le code que nous produisions était d'une certaine qualité. 
