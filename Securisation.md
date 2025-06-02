@@ -19,56 +19,125 @@ ASPECTS LEGAUX
 + Le wiki présente ce qui a été mis en place, ou aurait dû être mis en place, pour respecter le prescrit légal (traitement des données, backup, …)
 
 ```
-# 1. Analyse de la sécurité
+## 1. Analyse de la sécurité
 
-## 1.1 Biens à protéger
+### 1.1 Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+| Élément         | Pourquoi le protéger ?                                          | Principes concernés      |
+|----------------|------------------------------------------------------------------|---------------------------|
+| Code source     | Empêcher l’injection de code malveillant ou le vol de logique  | Intégrité, confidentialité |
+| Base de données | Contient les utilisateurs, réservations, tables, horaires      | Confidentialité, intégrité |
+| Serveur backend | Point d’entrée de l’API, vulnérable aux attaques réseaux        | Disponibilité, intégrité  |
 
-## 1.2 Risques
+---
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
+### 1.2 Risques
 
-Classez ces menaces en fonction du risque.]
+| Élément         | Menace                            | Probabilité | Impact | Risque global |
+|----------------|------------------------------------|-------------|--------|---------------|
+| Base de données | Injection SQL, accès non autorisé | Moyenne     | Élevé  | Élevé          |
+| Serveur API     | Déni de service, exploit Node     | Faible      | Élevé  | Moyen          |
+| Code source     | Mauvaise gestion GitHub           | Moyenne     | Moyen  | Moyen          |
+| Sessions        | Vol de token JWT                  | Moyenne     | Moyen  | Moyen          |
 
-## 1.3 Contre-mesures
+---
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+### 1.3 Contre-mesures
 
-## 1.4 Suivi de la sécurisation
+| Menace                        | Contre-mesure                             | Implémenté ? | Détails                                |
+|------------------------------|-------------------------------------------|--------------|----------------------------------------|
+| Injection SQL                | Paramétrage strict, requêtes préparées    | ✅            | Utilisation de `pg` avec query sécurisées |
+| Accès DB non autorisé        | Pas d’accès externe, mot de passe fort    | ✅            | DB Docker isolée, env vars              |
+| Vol de sessions JWT          | Expiration, rotation, HTTPS obligatoire   | ✅            | JWT avec expiration                     |
+| Failles via dépendances      | Mise à jour régulière (npm audit)         | ✅            | `npm audit fix` périodique              |
+| Exploit backend              | Vérification des entrées, types           | ✅            | TypeScript + Zod/validators             |
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
+---
 
-## 1.5 Diagramme de flux de données
+### 1.4 Suivi de la sécurisation
 
+- **Logs** : journaux serveur visibles via console et logs de conteneur Docker
+- **Surveillance** : erreurs visibles pendant les tests et développement
+- **Amélioration continue** :
+  - Audit via `npm audit`
+  - Tests manuels
+  - Possibilité future d’ajouter un outil comme Fail2Ban ou Sentry
+- **Responsabilité** : chaque membre veille sur sa partie ; relecture des PRs critiques
 
-# 2. Sécurisation
+---
 
-[Tout ce qui a été mis en place pour sécuriser l'application, le serveur, la DB, ... ]
+### 1.5 Diagramme de flux de données
 
-# 3. Validation de la sécurité
+📎 *[À intégrer depuis draw.io ou diagrams.net]*
 
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+- Communication sécurisée en HTTPS
+- Flux entre : utilisateur ⇄ Frontend ⇄ API ⇄ PostgreSQL
+- Raspberry Pi Pico communique avec l’API via des requêtes REST `POST`
 
-# 4. Cadre légal
+---
 
-## 4.1 Contraintes légales
+## 2. Sécurisation
 
-[Présentation des contraintes légales s'appliquant à votre application]
+- HTTPS activé via configuration NGINX (ou en local selon contexte)
+- Pas de ports ouverts inutiles (exposition contrôlée en dev)
+- JWT utilisé pour protéger toutes les routes utilisateurs
+- Mots de passe hashés via `bcrypt`
+- Variables sensibles stockées dans `.env`
+- Accès à la base PostgreSQL restreint à localhost/Docker network
+- Linter (Prettier) pour détecter erreurs syntaxiques
+- API REST avec validation d’entrée (via TypeScript)
 
-## 4.2 Mise en oeuvre de ces contraintes
+---
 
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+## 3. Validation de la sécurité
 
-# 5. Bilan et Limites
+- Utilisation de `npm audit`, `eslint`, et `docker logs`
+- Vérification manuelle des failles types :
+  - Injection SQL (non reproductible grâce à requêtes paramétrées)
+  - XSS (aucune donnée injectée dans le DOM côté client)
+- Aucun pentest tiers effectué mais validations internes par tests manuels
+- Suivi des failles connues via GitHub Dependabot
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi? Quelles sont les limites ? Et les améliorations à envisager ?]
+---
+
+## 4. Cadre légal
+
+### 4.1 Contraintes légales (RGPD)
+
+- Données utilisateurs (nom, prénom, mail, date naissance)
+- Droit à la suppression (delete user)
+- Pas de collecte de données sensibles (carte, téléphone, etc.)
+- Principe de minimisation appliqué
+
+### 4.2 Mise en œuvre
+
+- Possibilité de suppression de compte
+- Stockage sécurisé, accès limité
+- Pas de logs utilisateurs conservés inutilement
+- Données non partagées à des tiers
+
+---
+
+## 5. Bilan et limites
+
+- ✔️ Les mesures actuelles sont **suffisantes pour un projet académique**
+- 🔐 Points forts :
+  - Authentification JWT
+  - Pas de faille critique connue
+  - Environnement cloisonné
+
+- ⚠️ Limites :
+  - Pas de logging structuré centralisé
+  - Pas de rate-limiting
+  - Pas de suivi automatique d’activité suspecte
+  - Pas de sauvegarde automatisée de la DB
+
+➡️ En production, il faudrait :
+- Ajouter **rate limiting**
+- Mettre en place un **système de logs type Sentry**
+- Mettre en place un **système de backup journalier**
+- Appliquer une **politique de mot de passe plus stricte**
+
 
 
 
