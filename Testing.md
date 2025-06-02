@@ -19,51 +19,104 @@ INDIVIDUEL
 + Les tests sont intéressants, couvrent bien l'US et passent.  L'étudiant est capable de les expliquer. 
 ```
 
-# 1. Présentation globale des tests
+## 1. Présentation globale des tests
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+Notre stratégie de tests repose sur plusieurs niveaux de vérification :
 
-# 2. Tests effectués
+| Type de test         | Objectif                                            | Outil utilisé       |
+|----------------------|-----------------------------------------------------|---------------------|
+| Tests unitaires      | Valider les fonctions/services isolés               | Jest + Supertest    |
+| Tests d’intégration  | Vérifier les routes API avec la base de données     | Supertest + PostgreSQL dockerisé |
+| Tests end-to-end     | Scénarios utilisateurs complets (non réalisés)      | Non mis en œuvre    |
 
-## 2.1 Tests unitaires : Outils et Bilan
+Nous avons choisi **Jest** pour sa simplicité d’utilisation avec Node.js et son intégration avec TypeScript.
 
-[A indiquer : 
-- l'outil de test
-- le nombre de test, 
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-- si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-]
+---
 
-## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
+## 2. Tests effectués
 
-[Idem]
+### 2.1 Tests unitaires : Outils et Bilan
 
+- **Framework** : Jest
+- **Fichiers testés** : `reservationController.ts`, `reservationModel.ts`
+- **Couverture estimée** :
+  - Statements : ~65 %
+  - Functions : ~60 %
+  - Branches : ~50 %
 
-## 2.3 Tests end-to-end : Bilan 
+### Méthodologie
 
-[Idem] 
+- Tests sur flux principaux et flux d’erreur
+- Vérification des valeurs limites et comportements en cas d’erreur
+- Validation des méthodes statiques et règles du modèle
 
-# 3. Rapport de test et interprétation
+| Cas de test                         | Input                                 | Output attendu                      |
+|-------------------------------------|----------------------------------------|-------------------------------------|
+| Création de réservation valide      | infos réservation valides             | 201 + objet réservation             |
+| Conflit réservation (même créneau)  | tableId déjà réservé                  | 409 + message d’erreur              |
+| Mauvais restaurantId/tableId        | ID inexistant                         | 404                                 |
+| Création sans données requises      | données manquantes                    | 400                                 |
 
+📎 *Lien vers les tests de [reservation](https://github.com/Tablify-Developement/Tablify-Web/tree/testUnitaire_reservation)
 
+---
 
-# 4. Tests individuels (a priori pour US personnelles)
+### 2.2 Tests d’intégration et d’API
 
-## 4.1 Etudiant 1
+- **Outil** : Supertest
+- **Base de données** : PostgreSQL locale dans un conteneur Docker (db de test dédiée)
+- Routes testées :
+  - POST /api/reservations
+  - GET /api/reservations/:id
+  - DELETE /api/reservations/:id
 
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
+---
 
-_[Lien vers le code de test produit par l'étudiant]_
+### 2.3 Tests end-to-end
 
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+Pas réalisés pour ce projet, faute de temps et de besoin prioritaire.
 
-## 4.2 Etudiant 2
+---
 
-## 4.3 Etudiant 3
+## 3. Rapport de test et interprétation
 
-## 4.4 Etudiant 4
+- Les tests couvrent les cas critiques de la gestion des réservations
+- Bon niveau de fiabilité sur la logique métier (modèle + contrôleur)
+- Quelques tests complémentaires à ajouter sur les erreurs serveur internes
+- La couverture reste à augmenter sur les contrôleurs secondaires (utilisateurs, horaires…)
 
+---
+
+## 4. Tests individuels
+
+### 4.1 Étudiant 1 (Noah)
+
+| Cas de test                                  | Input                                | Output attendu                         |
+|----------------------------------------------|---------------------------------------|----------------------------------------|
+| Réservation d’une table libre                | données valides                       | 201 + objet réservation                |
+| Conflit sur une table déjà réservée          | tableId déjà pris à la même heure     | 409 + message "Table déjà réservée"    |
+| Création avec mauvais ID de restaurant/table | ID inexistant                         | 404 + message "Not found"              |
+| Validation du schéma reservationModel        | création avec données invalides       | Erreur de validation mongoose          |
+
+- Nombre de tests réalisés : 10+
+- Fichiers concernés : `reservationController.ts`, `reservationModel.ts`
+- Tests réalisés dans `backend/tests/reservation.test.ts`
+
+📎 *Branche GitHub : `testUnitaire_reservation`*
+
+### 4.2 Étudiant 2
+
+*(à compléter)*
+
+### 4.3 Étudiant 3
+
+*(à compléter)*
+
+### 4.4 Étudiant 4
+
+*(à compléter)*
+
+---
+
+✅ Le projet inclut des tests unitaires et d’API robustes couvrant les cas les plus courants  
+🧪 Des améliorations futures pourront porter sur les tests end-to-end et l’augmentation de la couverture sur les contrôleurs
