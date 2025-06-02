@@ -1,5 +1,5 @@
-## 🚀 US005 - Recherche de restaurants
-**Code** : US005
+## 🚀 US008 - Recherche de restaurants
+**Code** : US008
 
 **Auteur** : Rogier Noah
 
@@ -56,8 +56,8 @@ Permet aux clients de trouver facilement des restaurants qui correspondent à le
 ***
 
 
-## 🚀 US006 - Réservation d'une table
-**Code** : US006
+## 🚀 US009 - Réservation d'une table
+**Code** : US009
 
 **Auteur** : Rogier Noah
 
@@ -114,8 +114,8 @@ Permet aux clients de réserver une table en ligne, évitant ainsi les attentes 
 ***
 
 
-## 🚀 US007 - Confirmation de réservation par e-mail/SMS
-**Code** : US007
+## 🚀 US0010 - Confirmation de réservation par e-mail/SMS
+**Code** : US0010
 
 **Auteur** : Rogier Noah
 
@@ -168,8 +168,8 @@ Assure que le client reçoit une confirmation de sa réservation, renforçant ai
 ***
 
 
-## 🚀 US008 - Annulation de réservation
-**Code** : US008
+## 🚀 US0011 - Annulation de réservation
+**Code** : US0011
 
 **Auteur** : Rogier Noah
 
