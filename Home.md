@@ -7,7 +7,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 Defleriere Guillaume | GuillaumeDelferiere | [Lien US] | [Lien US] 
 Jones Cian | CianCode | [Lien US] | [Lien US] 
 Narcisi Emmanuel | manunar | [Lien US] | [Lien US] 
-Rogier Noah | Seignif | [Lien US] | [Lien US] 
+Rogier Noah | Seignif | US:[Recherche de restaurants](https://github.com/Tablify-Developement/Tablify-Web/issues/23), [Réservation d'une table](https://github.com/Tablify-Developement/Tablify-Web/issues/24), [Confirmation de réservation par e-mail](https://github.com/Tablify-Developement/Tablify-Web/issues/25), [Annulation de réservation](https://github.com/Tablify-Developement/Tablify-Web/issues/26), [Améliorations de la vérification d’email et des confirmations par mail](https://github.com/Tablify-Developement/Tablify-Web/issues/59), [Add global toast notifications for success & error handling](https://github.com/Tablify-Developement/Tablify-Web/issues/71)  | [Lien US] 
 
 
 ## Description du projet
