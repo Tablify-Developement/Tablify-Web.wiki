@@ -1,58 +1,124 @@
-# 0. Lien de la vidéo de présentation du projet 
-_[La vidéo doit être déposée dans votre canal d'équipe Teams]_
+# 📘 Bilan du projet – Tablify
 
-# 1. Bilan de la web app réalisée
+## 0. Lien de la vidéo de présentation du projet
 
-_[Etes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ? Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous ? Que faudrait-il ajouter ? ]_
+📎 La vidéo de présentation finale du projet a été déposée sur notre canal Teams.  
+(Lien à insérer après l’upload)
 
-_[Y a-t-il des bugs résiduelles ou une dette technique ? Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
+---
 
-_[Y a-t-il eu des changements d'architecture durant le projet, pour quelles raisons ?]_
+## 1. Bilan de la Web App réalisée
 
-# 2. Points forts du projet
+L’équipe est globalement satisfaite du produit final. Toutes les grandes étapes ont été menées à bien :
+- Spécifications des besoins avec le client
+- Conception UI/UX validée
+- Développement backend + frontend
+- Intégration de la communication avec le Raspberry Pi Pico
+- Déploiement et tests en conditions réelles
 
-_[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
+🎯 Les objectifs définis en début de projet ont été atteints :
+- Réservation en ligne
+- Gestion des utilisateurs et des restaurants
+- Intégration des capteurs IoT
+- Suivi en temps réel des tables
 
-## Global 
+Le client a validé les fonctionnalités principales et s’est montré enthousiaste à l’idée d’exploiter la solution à plus grande échelle.
 
-## Etudiant 1
+### Bugs résiduels & dette technique
 
-## Etudiant 2
+- Quelques ajustements restent à faire sur la stabilité des communications avec le Raspberry Pi.
+- Des cas de test manquent pour certaines erreurs spécifiques (ex. réseau coupé, timeout).
+- Une documentation API auto-générée pourrait être ajoutée (Swagger).
+- Une interface de suivi pour les techniciens (niveau matériel) pourrait aussi être développée dans une future version.
 
-## Etudiant 3
+👉 Toutes les tâches en attente ou bugs sont listés dans les issues du repository GitHub.
 
-## Etudiant 4
+### Évolutions d’architecture
 
-# 3. Bilan de la Collaboration
+- Ajout d’un middleware d’authentification (JWT) pour sécuriser les routes utilisateurs et admin.
+- Refonte de la logique de réservation en services modulaires.
+- Intégration progressive d’un système de logs structurés pour les opérations critiques.
 
-[Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
+Ces choix ont permis d'améliorer la maintenabilité du backend, faciliter les tests et l’extension de l’application.
 
-## Bilan de l'organisation du groupe
+---
 
-## Bilan de l'utilisation de Git
+## 2. Points forts du projet
 
-## Bilan de l'utilisation du gestionnaire de tâches
+- Fonctionnalité de **partage de table entre inconnus** inédite
+- Intégration **IoT complète** avec le Raspberry Pi Pico
+- **Interface intuitive** et responsive
+- Déploiement Dockerisé prêt à l’emploi
+- Système de **notification email** automatisé via SendGrid
+- Collaboration fluide et efficace entre les membres du groupe
 
-## Temps consacré au projet 
+### Global
 
-[Tableau à adapter à votre projet sur base de vos timesheets]
+Un projet complet, qui combine web, API, électronique, UX, sécurité et déploiement.
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 |  Etudiant 4 |
-|---------------|------------|------------|------------|------------|
-| Formation     |      xxh   |            |            |            |
-| Analyse US    |      xxh   |            |            |            |
-| Réunion       |      xxh   |            |            |            |
-| Backend       |      xxh   |            |            |            |
-| Backend DB    |      xxh   |            |            |            |
-| Backend API   |      ...   | ...        |            |            |
-| Frontend      |            |            |            |            |
-| Rédaction wiki|            |            |            |            |
-| ...           |            |            |            |            |
-| **Total**     |   **xxxh** |**xxxh**    |            |            |
+### Étudiant 1 : Noah
 
-_[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
+- A piloté le développement backend (API + logique métier)
+- A intégré SendGrid, JWT, et l’envoi de mails de vérification
+- A géré l’architecture logicielle globale
 
+### Étudiant 2
 
-# Bilans individuels
+*(à compléter)*
 
-_[Ne pas oublier de remettre le formulaire individuel qui fera office de rapport individuel.]_
+### Étudiant 3
+
+*(à compléter)*
+
+### Étudiant 4
+
+*(à compléter)*
+
+---
+
+## 3. Bilan de la collaboration
+
+### Organisation du groupe
+
+- Réunions régulières hebdomadaires
+- Suivi via GitHub Projects
+- Bon équilibre entre autonomie et collaboration
+
+### Utilisation de Git
+
+- Branches claires par fonctionnalité
+- Pull requests documentées
+- Merges validés en groupe
+
+### Utilisation du gestionnaire de tâches
+
+- Tâches suivies dans GitHub Projects
+- Avancement visualisé par Sprint
+- Rétrospective à chaque fin de sprint
+
+### Temps consacré au projet
+
+| Type de tâche      | Étudiant 1 | Étudiant 2 | Étudiant 3 | Étudiant 4 |
+|--------------------|------------|------------|------------|------------|
+| Formation          | xxh        |            |            |            |
+| Analyse US         | xxh        |            |            |            |
+| Réunion            | xxh        |            |            |            |
+| Backend            | xxh        |            |            |            |
+| Backend DB         | xxh        |            |            |            |
+| Backend API        | xxh        |            |            |            |
+| Frontend           | xxh        |            |            |            |
+| Rédaction wiki     | xxh        |            |            |            |
+| ...                | ...        |            |            |            |
+| **Total**          | xxxh       | xxxh       | xxxh       | xxxh       |
+
+### Analyse réflexive
+
+- La charge a été bien répartie entre les membres
+- Le temps investi a été conséquent mais justifié par la complexité du projet
+- Une meilleure préparation des tests finaux aurait permis de corriger certains détails plus tôt
+
+---
+
+## Bilans individuels
+
+📌 Chaque étudiant a rempli un formulaire individuel qui servira de rapport personnel pour l’évaluation finale.
