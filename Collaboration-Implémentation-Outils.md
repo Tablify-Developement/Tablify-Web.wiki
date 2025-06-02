@@ -42,56 +42,100 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 + Le groupe a mis en place des reviews de code systématiques et peut le démontrer
 ```
 
-# 1. Organisation du groupe
+## 1. Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+Le groupe s’est organisé autour de réunions hebdomadaires, principalement sur Discord, notre canal de communication principal.
 
-Nous avons utilisé comme outil de communication Discord. Nous avons créé un serveur sur lequel nous communiquions et faisions des réunions quand le besoin s'en faisait ressentir.  
-Nous faisions une réunion par semaine avant le cours pratique de Développement web afin de voir nos avancements et ce qui avait posé problème.  
-Nous faisons aussi une petite réunion après le cours afin de déterminer ce que chacun allait faire durant la semaine de travail. 
+### 🔄 Fréquence et planification :
+- Réunion de coordination chaque semaine avant le cours de Développement Web.
+- Réunion rapide en fin de journée de cours pour établir les tâches à réaliser dans la semaine.
+- Discussions spontanées sur Discord en cas de blocage ou d’avancement important.
 
-# 2. Ambiance dans le groupe
+### 📱 Outils de communication :
+- **Discord** : discussions, réunions vocales, salons organisés par sujet
+- **GitHub** : suivi du code, des branches, des tâches (Projects)
 
-_[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
+---
 
-L'ambiance dans le groupe est assez bonne. Nous avons cependant rencontré des difficultés de communications avec tous les membres du groupes ce qui a résulté en un manque de transparence dans le travail de certains membres du groupe.  
-Je pense personnellement (Guillaume) que le groupe a manqué d'organisation, il nous a manqué un réel leader de l'organisation afin de faire respecter les deadlines et d'assurer le bon fonctionnement du groupe
+## 2. Ambiance dans le groupe
 
-# 3. Outils utilisés
+L’ambiance de travail est globalement bonne.  
+Cependant, le groupe a rencontré des difficultés ponctuelles liées à :
+- Un manque de transparence ou de communication de certains membres
+- L’absence d’un leader de projet clairement identifié
 
+Des ajustements ont été faits pour mieux distribuer les responsabilités et recentrer les priorités collectives.
 
-## 3.1 Gestionnaire de tâches
+> ✅ Chaque membre a pu exprimer son point de vue et ajuster sa charge de travail.  
+> 🛠️ Des discussions ouvertes ont permis de recentrer les efforts sur la réussite du projet.
 
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
+---
 
-Nous avons utilisé Github Projects qui nous a permis d'avoir des tâches bien définies ainsi qu'une clareté suffisante sur les tâches que chacun doit effectuer.  
-Notre workflow est composé de 5 colonnes : 
-- Backlog : colonne comprenant les tâches brutes
-- Ready : colonne comprenant les tâches définies et prêtes à être prise en charge
-- In progress : colonne comprenant les tâches prises en charge par un collaborateur
-- In review : colonne comprenant les tâches finies qui doivent être revues par un autre collaborateur
-- Done : colonne comprenant les tâches finies qui ont été revues par un autre collaborateur
+## 3. Outils utilisés
 
-## 3.2 Gestionnaire de temps
-Nous avions prévu d'utiliser clockify.
+### 3.1 Gestionnaire de tâches
 
-## 3.3 Outils de communication et de partage
-Nous avons créé un serveur discord avec différents salons pour que chaque sujet soit séparé pour éviter toutes confusions.  
-Nous partageons aussi les documents ou liens importants dans ce serveur discord. 
+- **Outil utilisé** : GitHub Projects
+- **Structure** :
+  - `Backlog` – idées ou tâches non encore triées
+  - `Ready` – prêtes à être prises
+  - `In progress` – en cours de traitement
+  - `In review` – en attente de relecture
+  - `Done` – tâches terminées et validées
 
-## 3.4 Outils de développement
+Chaque membre s’auto-assigne ses tâches. Les User Stories sont distinguées des tâches techniques via étiquettes.
 
-_[IDE, extensions, test, etc...]_
+### 3.2 Gestion du temps
 
-Nous avons décidé d'utiliser Webstorm comme IDE.  
+- **Outil prévu** : Clockify (peu utilisé)
+- Suivi majoritairement manuel ou basé sur l’estimation des plages de travail
+- Estimation par types de tâches (frontend, backend, API, réunions, etc.)
 
-## 3.5 Autres outils
+### 3.3 Outils de communication et de partage
 
-_[Quels autres outils ont été utilisés?  Pourquoi?]_
+- **Discord** : serveur dédié avec salons par thème (bug, planification, API…)
+- **GitHub** : principal outil de partage de code, commits et fichiers techniques
+- **Google Drive** (optionnel) : pour stockage de documents annexes
+- **Figma** : pour les maquettes et validations visuelles avec le client
 
+### 3.4 Outils de développement
 
-# 4. Qualité du code
+| Outil         | Usage                                    |
+|---------------|-------------------------------------------|
+| WebStorm      | IDE principal (intégration avec Node/TS) |
+| VSCode        | Utilisé ponctuellement                   |
+| Postman       | Tests d’API                              |
+| Docker        | Lancement de PostgreSQL local            |
 
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+### 3.5 Autres outils
 
-Nous avons utilisé L'IA générative pour nous assurer que le code que nous produisions était d'une certaine qualité. 
+- **draw.io** : schémas, ordinogrammes
+- **Markdown** : rédaction de la documentation technique
+- **SendGrid** : envoi d’e-mails automatiques
+
+---
+
+## 4. Qualité du code
+
+### 4.1 Conventions et outils
+
+- **Convention implicite** suivie : nommage en camelCase, séparation logique en modules
+- **Linter utilisé** : Prettier (localement sur WebStorm/VSCode)
+- **Types** : utilisation de TypeScript côté backend et frontend
+
+### 4.2 Revue de code
+
+- Pull requests systématiquement créées
+- Validation entre pairs avant merge
+- Relectures réalisées lors de réunions Discord en partage d’écran
+
+### 4.3 Documentation du code
+
+- Commentaires intégrés dans les modules critiques
+- API documentée partiellement dans les fichiers sources
+- Objectif : rendre le projet compréhensible pour un développeur externe
+
+---
+
+✅ L’organisation et les outils mis en place ont permis de structurer efficacement la collaboration malgré les défis rencontrés.  
+💡 Des axes d’amélioration subsistent, notamment sur le suivi du temps et la formalisation de certaines bonnes pratiques (tests automatisés, convention écrite de code).
