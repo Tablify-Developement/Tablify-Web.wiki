@@ -4,62 +4,89 @@
 + Les spécificités de la technologie choisie sont mises en avant : avantages / inconvénients et comparaison avec minimum deux technologies concurrentes.  
 ```
 
-# Choix des technologies
-
 ## 1. Backend
 
-### Technologies choisies avec justification
+### Technologie principale
 
-Nous avons choisi **Node.js** avec **Express.js** pour le backend.
+- **Node.js** avec **Express.js**
+- **TypeScript** pour une meilleure robustesse du code
+- **JWT (JSON Web Token)** pour l’authentification sécurisée
 
-#### 1.1 Justification du choix
+### Justification
 
-- **Performance et scalabilité** : Modèle asynchrone et non-bloquant, idéal pour les applications en temps réel.
-- **Écosystème riche** : Large variété de modules disponibles via NPM.
-- **Uniformité du langage** : Utilisation de JavaScript sur toute la stack.
+Node.js permet de développer rapidement une API asynchrone et scalable.  
+Express.js offre un framework minimaliste mais puissant, idéal pour construire une API RESTful.
 
-#### Comparaison
+- Asynchrone par nature
+- Parfait pour les opérations réseau fréquentes (appels IoT)
+- Large communauté et documentation
 
-- **Django (Python)** : Moins adapté aux systèmes asynchrones.
-- **Spring Boot (Java)** : Plus complexe et lourd.
+### Comparaison
+
+| Technologie    | Avantages                                           | Inconvénients                                 |
+|----------------|-----------------------------------------------------|------------------------------------------------|
+| **Node.js (choisi)**  | Rapide, asynchrone, riche écosystème            | Mono-threadé (non bloquant mais attention CPU) |
+| Django (Python) | ORM intégré, admin automatique, structure solide   | Plus lourd, moins orienté microservices        |
+| Spring Boot (Java) | Robuste, sécurisé, standard en entreprise        | Verbeux, temps de démarrage long               |
 
 ---
 
-## 2. Backend : base de données
+## 2. Base de données Backend
 
-### Technologies choisies avec justification
+### Technologie
 
-Nous avons choisi **PostgreSQL** comme base de données.
+- **PostgreSQL** (via Docker Compose)
 
-#### 2.1 Justification du choix
+### Justification
 
-- **Fiabilité et intégrité** : Support ACID complet.
-- **Performance** : Meilleure gestion des transactions complexes.
-- **Extensibilité** : Support natif du JSON tout en restant SQL.
+PostgreSQL a été choisi pour sa rigueur relationnelle et sa compatibilité avec les architectures RESTful.  
+Il est déployé en local dans un conteneur Docker, ce qui facilite l'installation, le partage et l'intégration dans un environnement de développement collaboratif.
 
-#### Comparaison
+- Base SQL robuste avec support des contraintes, transactions et relations
+- Compatible avec les ORM et outils d’administration classiques
+- Déploiement isolé et réplicable via Docker
 
-- **MongoDB** : Moins efficace pour les relations complexes.
-- **MySQL** : Moins performant sur des requêtes analytiques.
+### Comparaison
+
+| Technologie     | Avantages                                       | Inconvénients                            |
+|-----------------|--------------------------------------------------|-------------------------------------------|
+| **PostgreSQL (choisi)** | Relations fortes, transactions, standard SQL  | Moins flexible pour données très imbriquées |
+| MongoDB         | Flexible, rapide, schéma libre                  | Pas de jointures natives, risque d’incohérences |
+| MySQL           | Rapide, connu, facile à héberger                | Moins riche que PostgreSQL en fonctionnalités |
 
 ---
 
 ## 3. Frontend
 
-### Technologies choisies avec justification
+### Technologie
 
-Nous avons choisi **Next.js** avec **TailwindCSS**.
+- **Next.js** (basé sur React.js)
+- Utilisation de **TypeScript**
+- **Tailwind CSS** pour le style
 
-#### 3.1 Justification du choix
+### Justification
 
-**Next.js** :
-- Rendu côté serveur (SSR) et statique (SSG) pour de meilleures performances.
-- Gestion du routage et des API routes intégrée.
+Next.js permet une génération hybride (statique/SSR) optimisée pour le SEO et la performance.  
+React offre une interface modulaire, réactive et maintenable.
 
-**Comparaison** :
-- **Vue.js** : Moins flexible en SSR.
-- **Angular** : Plus complexe.
+- Routing intégré
+- Rendu serveur pour des performances accrues
+- Support natif des API côté client/serveur
 
-**TailwindCSS** :
-- Utility-first pour un style rapide et efficace.
-- CSS optimisé, contrairement à Bootstrap.
+### Comparaison
+
+| Technologie      | Avantages                                         | Inconvénients                            |
+|------------------|----------------------------------------------------|-------------------------------------------|
+| **Next.js (choisi)** | SSR + SSG, API intégrée, très performant         | Courbe d’apprentissage plus technique     |
+| Vue.js           | Syntaxe intuitive, simple à prendre en main        | Moins utilisé dans les projets pro React  |
+| Angular          | Framework complet, structuration imposée           | Lourd, verbeux, overkill pour petits projets |
+
+---
+
+## 4. Outils complémentaires
+
+- **JWT** : pour authentifier les utilisateurs côté API de manière sécurisée
+- **SendGrid** : pour les emails de confirmation et notifications
+- **GitHub** : versionnage, GitHub Actions pour CI/CD, gestion des issues
+- **Postman / Thunder Client** : tests des routes API pendant le dev
+- **Figma** : prototypage des interfaces web (validation client)
