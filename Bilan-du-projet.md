@@ -64,7 +64,12 @@ Un projet complet, qui combine web, API, électronique, UX, sécurité et déplo
 
 ### Étudiant 2
 
-*(à compléter)*
+- A conçu et développé le système de Social Dining Matching de A à Z
+- A créé l'algorithme de compatibilité basé sur les intérêts partagés entre utilisateurs
+- A développé l'interface complète de gestion des centres d'intérêts avec catégories et suggestions
+- A implémenté la page /social-matching avec fonctionnalités de recherche et filtrage
+- A géré l'intégration technique entre le système de matching et l'architecture existante
+- A résolu les conflits de merge complexe et assuré la stabilité du système après intégration
 
 ### Étudiant 3
 
