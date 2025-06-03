@@ -126,7 +126,6 @@ La plateforme web inclut :
   - Typographie lisible et professionnelle
 - **Validation client** : maquettes acceptées par le client
 
-📎 *Lien vers les maquettes finales : à insérer*
 
 ---
 
