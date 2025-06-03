@@ -62,7 +62,7 @@ Un projet complet, qui combine web, API, électronique, UX, sécurité et déplo
 - A intégré SendGrid, JWT, et l’envoi de mails de vérification
 - A géré l’architecture logicielle globale
 
-### Étudiant 2
+### Étudiant 2 :  Emmanuel
 
 - A conçu et développé le système de Social Dining Matching de A à Z
 - A créé l'algorithme de compatibilité basé sur les intérêts partagés entre utilisateurs
