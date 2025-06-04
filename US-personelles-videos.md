@@ -19,4 +19,4 @@ Elle doit contenir dans cet ordre :
 
 # 1. Liens vers les vidéos personnelles
 
--Noah Rogier : (https://youtu.be/ur6SuKEZcy8)
+-Noah Rogier : https://youtu.be/ur6SuKEZcy8
