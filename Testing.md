@@ -89,7 +89,7 @@ Pas réalisés pour ce projet, faute de temps et de besoin prioritaire.
 
 ## 4. Tests individuels
 
-### 4.1 Étudiant 1 (Noah)
+### 4.1 Noah Rogier
 
 | Cas de test                                  | Input                                | Output attendu                         |
 |----------------------------------------------|---------------------------------------|----------------------------------------|
