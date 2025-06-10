@@ -21,3 +21,4 @@ Elle doit contenir dans cet ordre :
 
 -Noah Rogier : https://youtu.be/ur6SuKEZcy8
 - Guillaume Delferiere : [vidéo présentation us perso](https://ephec-my.sharepoint.com/:u:/g/personal/he202286_students_ephec_be/ES_XYShTuC9OutaaLakVRSQBRVsGXqFYbm0W8Tmzdcz7BQ?e=GkkR1u)
+- Emmanuel Narcisi: [vidéo US perso] (https://ephec-my.sharepoint.com/:v:/g/personal/he202422_students_ephec_be/EdiGj76H6q9BvCOsp2T9vn4BhGD3aZqFHRZXIo-hHy9RWQ?e=OoVuhD&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
