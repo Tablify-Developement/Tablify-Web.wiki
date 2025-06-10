@@ -20,3 +20,4 @@ Elle doit contenir dans cet ordre :
 # 1. Liens vers les vidéos personnelles
 
 -Noah Rogier : https://youtu.be/ur6SuKEZcy8
+- Guillaume Delferiere : [vidéo présentation us perso](https://ephec-my.sharepoint.com/:u:/g/personal/he202286_students_ephec_be/ES_XYShTuC9OutaaLakVRSQBRVsGXqFYbm0W8Tmzdcz7BQ?e=GkkR1u)
