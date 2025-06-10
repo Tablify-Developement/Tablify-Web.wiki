@@ -1,1 +1,1 @@
-Video US perso Emmanuel: https://ephec-my.sharepoint.com/:v:/g/personal/he202422_students_ephec_be/EdiGj76H6q9BvCOsp2T9vn4BhGD3aZqFHRZXIo-hHy9RWQ?e=OoVuhD&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
+.
