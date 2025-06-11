@@ -20,5 +20,5 @@ Elle doit contenir dans cet ordre :
 # 1. Liens vers les vidéos personnelles
 
 - Noah Rogier : [vidéo présentation us perso](https://ephec-my.sharepoint.com/:v:/g/personal/he202449_students_ephec_be/EQxbS7cDchNOuVW5TJD3J-0B5gt1tu3CBL-mg4NlVfc_BA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=2tkDTO)
-- Guillaume Delferiere : [vidéo présentation us perso](https://ephec-my.sharepoint.com/:u:/g/personal/he202286_students_ephec_be/ES_XYShTuC9OutaaLakVRSQBRVsGXqFYbm0W8Tmzdcz7BQ?e=GkkR1u)
+- Guillaume Delferiere : [vidéo présentation us perso](https://ephec-my.sharepoint.com/:v:/g/personal/he202286_students_ephec_be/EWmWdjpcmSlOmhAzJMy8x24BGyYPwT7V1Acq51Ac7c82Ow?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=FLTuTK)
 - Emmanuel Narcisi: [vidéo US perso](https://ephec-my.sharepoint.com/:v:/g/personal/he202422_students_ephec_be/EdiGj76H6q9BvCOsp2T9vn4BhGD3aZqFHRZXIo-hHy9RWQ?e=OoVuhD&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
