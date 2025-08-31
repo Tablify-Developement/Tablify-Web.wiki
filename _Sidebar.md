@@ -37,4 +37,4 @@
 
 11. [Bibliographie](https://github.com/Tablify-Developement/Tablify-Web/wiki/Bibliographie)
 
-12. [US EMMANUEM AOUT](https://github.com/Tablify-Developement/Tablify-Web/wiki/Bibliographie)
+12. [US EMMANUEM AOUT](https://github.com/Tablify-Developement/Tablify-Web/wiki/User-STORIES-EMMANUEL)
