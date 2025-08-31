@@ -31,7 +31,7 @@ Permet à l’utilisateur d’affiner ses préférences et d’obtenir des sugge
 - Implémenter le composant UI (slider/étoiles).  
 - Mettre à jour l’API PATCH `/user/interests/:id`.  
 - Gérer la sauvegarde automatique avec feedback visuel.  
-- Écrire des tests unitaires et e2e.
+
 
 ## 🔷 Prérequis techniques
 - DB : Table `user_interests` avec champ `intensity` (1–5).  
@@ -62,8 +62,8 @@ Améliore la pertinence des suggestions et augmente les chances de réserver un 
 
 ## 🔷 Scénario de test
 1. L’utilisateur avec plusieurs intérêts voit une liste de restaurants classés par correspondance.  
-2. L’utilisateur filtre par “Cuisine italienne” → seuls les restaurants correspondants apparaissent.  
-3. Aucun restaurant correspondant → message d’empty state affiché avec CTA pour élargir les filtres.
+2. L’utilisateur filtre par “Fast Food” → seuls les restaurants correspondants apparaissent.  
+
 
 ## 🔷 Dépendances
 - Algorithme de matching v2.  
@@ -126,32 +126,28 @@ Assure que seuls des restaurants vérifiés apparaissent, renforçant la confian
 
 ## 🔷 Description
 En tant qu’utilisateur,  
-Je souhaite voir les profils des autres convives avant de réserver une table,  
+Je souhaite voir les qui participe à la table avant de prendre une réservation,  
 Afin de choisir une expérience sociale qui me convient.
 
 ## 🔷 Valeur pour le client
 Permet aux utilisateurs de vivre une expérience sociale enrichissante, en choisissant des tables avec des personnes compatibles.
 
-## 🔷 Critères d’acceptation
-- Affichage des profils des convives (nom, avatar, bio courte).  
+## 🔷 Critères d’acceptation.  
 - Mise en avant des centres d’intérêt communs.  
 - Score de compatibilité affiché.  
-- Option “Changer de table” proposée.
 
 ## 🔷 Scénario de test
 1. L’utilisateur voit 3 autres convives avec leurs centres d’intérêt communs.  
-2. L’utilisateur clique sur “Changer de table” → suggestions alternatives proposées.  
-3. L’utilisateur non connecté → redirigé vers la connexion.
+2. L’utilisateur non connecté → redirigé vers la connexion.
 
-## 🔷 Dépendances
-- API profils utilisateurs.  
+## 🔷 Dépendances  
 - Algorithme de compatibilité.
 
 ## 🔷 Tâches Techniques
 - Développer endpoint GET `/tables/:id/attendees`.  
 - Implémenter calcul de compatibilité (vecteurs intérêts/intensité).  
 - Créer composant UI `TablePreview`.  
-- Gérer l’option de changement de table.
+
 
 ## 🔷 Prérequis techniques
 - DB : Table `table_attendees`.  
